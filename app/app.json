@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Anchor ADHD Support",
+    "slug": "anchor-adhd-support",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "anchoradhd",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1f1b"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anchoradhd.support"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a1f1b"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.anchoradhd.support"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
